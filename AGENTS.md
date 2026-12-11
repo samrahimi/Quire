@@ -1,6 +1,6 @@
 # Quire engineering guide
 
-Quire is a local Electron app with a React renderer and a fiction workflow library shared with a standalone CLI. Start with the smallest reproduction that exercises the failing layer. For expected product behavior, see the [user guide](README.md). For working on a novel through Codex or Claude, see the [standalone skill](skill/quire-novel/SKILL.md).
+Quire is a local Electron app with a React renderer and a fiction workflow library shared with a standalone CLI. Start with the smallest reproduction that exercises the failing layer. For expected product behavior, see the [user guide](docs/user-guide.md). For working on a novel through Codex or Claude, see the [standalone skill](skill/quire-novel/SKILL.md).
 
 ## Run it in a disposable profile
 

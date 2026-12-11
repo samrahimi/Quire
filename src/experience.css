@@ -1,0 +1,301 @@
+.choice {
+  position: relative;
+  min-width: 0;
+}
+.choice input[role='combobox']:not([type='checkbox']) {
+  padding-right: 30px;
+  width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+.tagbox .choice {
+  flex: 1;
+  min-width: min(225px, 100%);
+}
+.choice .choicesToggle {
+  position: absolute;
+  right: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 4px;
+  color: var(--grey);
+}
+.choicesToggle svg {
+  width: 16px;
+  height: 16px;
+}
+.suggestions {
+  z-index: 100;
+  position: fixed;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 5px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  box-shadow:
+    0 9px 30px #122a2926,
+    0 2px 4px #122a290e;
+}
+.suggestions button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  color: var(--ink);
+  font-weight: 450;
+  overflow-wrap: anywhere;
+  padding: 8px 10px;
+}
+.suggestions button:hover,
+.suggestions button.highlight,
+.suggestions button[aria-selected='true'] {
+  background: var(--soft);
+  color: var(--accent);
+}
+.modelList button {
+  font-variant-numeric: tabular-nums;
+}
+.routerBanner {
+  display: flex;
+  background: var(--soft);
+  border-radius: 11px;
+  padding: 12px 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+  gap: 12px;
+}
+.routerBanner small {
+  display: block;
+  margin-top: 4px;
+  line-height: 1.4;
+  font-size: 12px;
+}
+.routerBanner button {
+  flex: none;
+  background: var(--card);
+  font-size: 12px;
+}
+.modelgrid {
+  grid-template-columns: minmax(147px, 1fr) minmax(0, 2.1fr) minmax(102px, 0.8fr);
+  margin-top: 9px;
+  gap: 10px;
+}
+.modelgrid .modelField {
+  min-width: 0;
+  margin: 0;
+}
+.modelField .choice {
+  margin-top: 7px;
+}
+.modelgrid .imageModel {
+  grid-column: span 2;
+}
+.modelgrid select,
+.modelgrid input[role='combobox'] {
+  font-size: 13px;
+}
+.pref {
+  padding-bottom: 13px;
+  margin-bottom: 14px;
+}
+.apiKeys {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.compatibleFields {
+  margin-top: 12px;
+}
+.apiKeys .field {
+  margin: 0;
+}
+.apiKeys .textbtn {
+  font-size: 12px;
+  padding: 6px 0;
+}
+.modal p.settingsHelp {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 660px) {
+  .routerBanner {
+    align-items: start;
+    flex-direction: column;
+  }
+  .modelgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .modelgrid .modelField {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .apiKeys {
+    grid-template-columns: 1fr;
+  }
+}
+.progress .openActivity {
+  font-variant-numeric: tabular-nums;
+  min-width: 0;
+}
+.openActivity span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 40vw;
+}
+.openActivity time {
+  opacity: 0.78;
+}
+.activityCard {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  margin: 10px 0 4px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px #132e2605;
+}
+.traceHeader {
+  width: 100%;
+  display: flex;
+  text-align: left;
+  gap: 7px;
+  padding: 12px;
+  align-items: center;
+  color: var(--accent);
+  font-size: 13px;
+}
+.traceHeader span {
+  flex: 1;
+  min-width: 0;
+}
+.traceHeader small,
+.traceRow small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 440;
+  line-height: 1.5;
+  color: var(--grey);
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}
+.traceHeader svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+.traceHeader svg:first-child {
+  height: 19px;
+  width: 19px;
+  margin-right: 3px;
+}
+.traceHeader[aria-expanded='true'] svg:last-child {
+  transform: rotate(180deg);
+}
+.activityCard time {
+  font-size: 11.5px;
+  color: var(--grey);
+  font-variant-numeric: tabular-nums;
+}
+.traceBody {
+  max-height: min(39vh, 405px);
+  overflow: auto;
+  padding: 14px 13px 1px;
+  border-top: 1px solid var(--line);
+  overscroll-behavior: contain;
+}
+.traceRow {
+  display: flex;
+  position: relative;
+  gap: 9px;
+  align-items: flex-start;
+  line-height: 1.45;
+  font-size: 12.5px;
+  padding: 0 0 15px;
+}
+.traceRow:not(:last-child):before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  top: 21px;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+}
+.traceSymbol {
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--accent);
+}
+.traceSymbol svg {
+  width: 13px;
+  height: 13px;
+}
+.traceContent {
+  min-width: 0;
+  flex: 1;
+  padding-top: 1px;
+}
+.traceName {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.traceName b {
+  font-weight: 600;
+}
+.traceRow.running .traceName,
+.traceRow.running .traceStats {
+  color: var(--accent);
+}
+.traceSummary {
+  font-size: 12.5px;
+  line-height: 1.56;
+  padding: 9px 10px;
+  border-radius: 8px;
+  background: var(--layer);
+  margin: 8px 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.traceSummary span {
+  display: block;
+  color: var(--accent);
+  font-weight: 620;
+  font-size: 11px;
+  margin-bottom: 3px;
+}
+.tracePreview {
+  font: 14px/1.58 'Source Serif 4';
+  white-space: pre-wrap;
+  padding: 2px 0 14px;
+  overflow-wrap: anywhere;
+}
+.composer .row small {
+  min-width: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.catalogStatus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: -4px 0 14px;
+  color: var(--grey);
+  font-size: 12px;
+}
+.catalogStatus button {
+  flex: none;
+  font-size: 12px;
+  padding: 4px 0;
+}

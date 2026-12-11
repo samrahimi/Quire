@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quire Novel Studio"
+  short_description: "Plan, draft, and revise fiction with author control"
+  default_prompt: "Use $quire-novel to develop this premise into an editable beat outline, then draft and review the opening chapter."
